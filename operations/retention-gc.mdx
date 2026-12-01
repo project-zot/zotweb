@@ -146,7 +146,7 @@ This example has two policies. The first uses every attribute. The second is a d
     Tag patterns are Go regular expressions that aren't anchored. `v2.*` also matches `rev2` and `my-v2`. Use `^v2\\..*$` in JSON to match only tags that start with `v2.`. An invalid pattern stops zot at startup.
   </Accordion>
   <Accordion title="Untagged manifests and referrers">
-    - Zot evaluates tagged and untagged manifests separately.
+    - zot evaluates tagged and untagged manifests separately.
     - `deleteUntagged` is the master switch. When it's `true`, `keepUntagged` protects untagged manifests that meet at least one of its rules.
     - Rules that depend on pull or push times use zot's metadata (MetaDB) statistics. If those statistics aren't available, zot falls back to delay-based cleanup.
     - `delay` protects new untagged manifests and referrers from removal. This matters while a client is still uploading the pieces of an image.
