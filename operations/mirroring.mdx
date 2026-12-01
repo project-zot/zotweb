@@ -139,7 +139,7 @@ You configure sync under `extensions.sync`. This example is a full mirror of two
 </ParamField>
 
 <ParamField path="extensions.sync.credentialsFile" type="string">
-  Path to a JSON file with credentials for upstream registries, keyed by registry address. Zot ignores this file for any registry that sets a `credentialHelper`.
+  Path to a JSON file with credentials for upstream registries, keyed by registry address. zot ignores this file for any registry that sets a `credentialHelper`.
 
   ```json
   {
@@ -688,7 +688,7 @@ To copy everything, set a polling interval on the new registry and use `**` as t
 
 ## Sync in a cluster
 
-[Scale-out clustering](/operations/clustering/scale-out) is compatible with sync, whether on demand or periodic. Zot hashes each repository name to one instance, and only that instance syncs the repository.
+[Scale-out clustering](/operations/clustering/scale-out) is compatible with sync, whether on demand or periodic. zot hashes each repository name to one instance, and only that instance syncs the repository.
 
 ## Sync and retention
 
